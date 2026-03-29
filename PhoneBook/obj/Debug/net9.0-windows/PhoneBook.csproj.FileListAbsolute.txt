@@ -1,0 +1,16 @@
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\bin\Debug\net9.0-windows\PhoneBook.exe
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\bin\Debug\net9.0-windows\PhoneBook.deps.json
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\bin\Debug\net9.0-windows\PhoneBook.runtimeconfig.json
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\bin\Debug\net9.0-windows\PhoneBook.dll
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\bin\Debug\net9.0-windows\PhoneBook.pdb
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.Form1.resources
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.csproj.GenerateResource.cache
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.AssemblyInfoInputs.cache
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.AssemblyInfo.cs
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.csproj.CoreCompileInputs.cache
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.dll
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\refint\PhoneBook.dll
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.pdb
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\PhoneBook.genruntimeconfig.cache
+C:\Users\kosti\source\repos\PhoneBook\PhoneBook\obj\Debug\net9.0-windows\ref\PhoneBook.dll

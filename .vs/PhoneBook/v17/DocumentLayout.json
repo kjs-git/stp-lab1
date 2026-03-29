@@ -1,0 +1,131 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|c:\\users\\kosti\\source\\repos\\phonebook\\phonebook\\abonentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|solutionrelative:phonebook\\abonentlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|c:\\users\\kosti\\source\\repos\\phonebook\\phonebook\\abonent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|solutionrelative:phonebook\\abonent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|c:\\users\\kosti\\source\\repos\\phonebook\\phonebook\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|solutionrelative:phonebook\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|c:\\users\\kosti\\source\\repos\\phonebook\\phonebook\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|solutionrelative:phonebook\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|c:\\users\\kosti\\source\\repos\\phonebook\\phonebook\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|solutionrelative:phonebook\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|C:\\Users\\kosti\\source\\repos\\PhoneBook\\phonebook\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|solutionrelative:phonebook\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|c:\\users\\kosti\\source\\repos\\phonebook\\phonebook\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8BEBA56E-E81E-4BBC-9F88-52068A771D49}|PhoneBook\\PhoneBook.csproj|solutionrelative:phonebook\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Program.cs",
+              "RelativeDocumentMoniker": "PhoneBook\\Program.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Program.cs",
+              "RelativeToolTip": "PhoneBook\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T15:30:21.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Form1.resx",
+              "RelativeDocumentMoniker": "PhoneBook\\Form1.resx",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Form1.resx",
+              "RelativeToolTip": "PhoneBook\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-03T15:30:18.885Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Form1.cs",
+              "RelativeDocumentMoniker": "PhoneBook\\Form1.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Form1.cs [Design]",
+              "RelativeToolTip": "PhoneBook\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:02:50.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "PhoneBook\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Form1.Designer.cs",
+              "RelativeToolTip": "PhoneBook\\Form1.Designer.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwEAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:00:14.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Form1.cs",
+              "RelativeDocumentMoniker": "PhoneBook\\Form1.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Form1.cs",
+              "RelativeToolTip": "PhoneBook\\Form1.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAI0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:51:58.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AbonentList.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\AbonentList.cs",
+              "RelativeDocumentMoniker": "PhoneBook\\AbonentList.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\AbonentList.cs",
+              "RelativeToolTip": "PhoneBook\\AbonentList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:44:02.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Abonent.cs",
+              "DocumentMoniker": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Abonent.cs",
+              "RelativeDocumentMoniker": "PhoneBook\\Abonent.cs",
+              "ToolTip": "C:\\Users\\kosti\\source\\repos\\PhoneBook\\PhoneBook\\Abonent.cs",
+              "RelativeToolTip": "PhoneBook\\Abonent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:43:15.691Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
